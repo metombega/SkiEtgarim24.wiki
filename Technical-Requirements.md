@@ -20,7 +20,7 @@ Styling:
 Tailwind
 
 UX/UI:
-Figma
+Visily/Figma
 
 Version Control:
 GitHub
